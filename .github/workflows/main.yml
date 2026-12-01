@@ -11,7 +11,7 @@ on:
   # run on every push on the master branch
   push:
     branches:
-    - master
+    - main
 
 jobs:
   generate:
@@ -27,8 +27,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#c65310&color_dots=#ebedf0,#fed7aa,#faa52e,#f37d16,#c65310
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#faa52e&color_dots=#161b22,#5c2a0a,#9a430d,#c65310,#f37d16
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
