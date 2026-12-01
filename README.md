@@ -6,7 +6,6 @@
   <a href="https://presencia.com.br"><img src="https://img.shields.io/badge/presencia.com.br-f37d16?style=for-the-badge" alt="Site da Presencia"/></a>
   <a href="https://linkedin.com/in/engpisa"><img src="https://img.shields.io/badge/LinkedIn-1a1d23?style=for-the-badge" alt="LinkedIn"/></a>
   <a href="mailto:pisa.cesar@presencia.com.br"><img src="https://img.shields.io/badge/E--mail-1a1d23?style=for-the-badge&logo=maildotru&logoColor=f37d16" alt="E-mail"/></a>
-  <a href="https://discord.gg/u9QY7ZDbZQ"><img src="https://img.shields.io/badge/Discord-1a1d23?style=for-the-badge&logo=discord&logoColor=f37d16" alt="Discord"/></a>
 </p>
 
 ## Olá 👋
